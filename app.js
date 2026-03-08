@@ -14,20 +14,7 @@ let container = document.querySelector(".btn-container");
 let circle = document.querySelector("#text");
 let outerCircle = document.querySelector(".circle");
 
-// document.addEventListener("keypress", function () {
-//   if (started == false) {
-//     circle.style.color = "";
-//     circle.innerHTML = "";
-//     circle.style.textShadow = "";
-//     container.style.boxShadow = "";
-//     outerCircle.style.backgroundColor = "";
-//     started = true;
-//     h3.innerText = "";
-
-//     levelUp();
-//   }
-// });
-function startGame() {
+document.addEventListener("keypress", function () {
   if (started == false) {
     circle.style.color = "";
     circle.innerHTML = "";
@@ -39,11 +26,7 @@ function startGame() {
 
     levelUp();
   }
-}
-
-document.addEventListener("keypress", startGame);
-document.addEventListener("touchstart", startGame);
-document.addEventListener("click", startGame);
+});
 
 function gameFlash(btn) {
   btn.classList.add("flash");
